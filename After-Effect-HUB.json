@@ -109,16 +109,6 @@
   },
   {
     "category": "extension",
-    "name": "Geo Layer",
-    "version": "1.20.0",
-    "last_updated": "2026-10-31",
-    "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/GEOlayers.3.v1.20.0.zip",
-    "description": "",
-    "sha256": "ae9bf09c813ceb1ff9dfc5fc4ccd92c6d5db6aea3ed45e8046af930063d9b2b5",
-    "size_bytes": 13539810
-  },
-  {
-    "category": "extension",
     "name": "SaaS.Kit",
     "version": "1.0",
     "last_updated": "2026-11-03",
@@ -1154,16 +1144,6 @@
     "size_bytes": 4882736
   },
   {
-    "id": "versioner",
-    "category": "script",
-    "name": "Versioner",
-    "version": "11",
-    "last_updated": "2026-11-07",
-    "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/Versioner-11.zip",
-    "sha256": "004d1a7cc4ef0b2197e52ebc19d0b006b94de870e37f20a500118a97e83f788c",
-    "size_bytes": 681365
-  },
-  {
     "id": "voicelab",
     "category": "extension",
     "name": "VoiceLab",
@@ -2116,17 +2096,6 @@
     "size_bytes": 516
   },
   {
-    "id": "group-therapy",
-    "category": "plugin",
-    "name": "Group.Therapy",
-    "version": "4.1",
-    "last_updated": "2026-11-19",
-    "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/Group.Therapy.core-4.1.zip",
-    "sha256": "8d9d5d947268b6b8b9105584ab40892f24b385015aabcdaa43daec4b248f8ec9",
-    "size_bytes": 5279240,
-    "plugin_type": "core"
-  },
-  {
     "id": "layer-thief",
     "category": "script",
     "name": "Layer.Thief",
@@ -2277,11 +2246,11 @@
     "id": "composure",
     "category": "extension",
     "name": "Composure",
-    "version": "1.0",
-    "last_updated": "2026-11-21",
-    "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/Composure-1.0.zip",
-    "sha256": "3e92a32ec1f2b6ec11b835925bd56bd1fe71138ead2b2c0067b212cf441d2d11",
-    "size_bytes": 3066952
+    "version": "1.0.1",
+    "last_updated": "2026-11-30",
+    "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/Composure-1.0.1.zip",
+    "sha256": "efbcdbe9783e26d29828db1f009ac9d6a7498265dea8b783eb47ca3055e8caff",
+    "size_bytes": 3067254
   },
   {
     "id": "control-group",
@@ -2709,5 +2678,164 @@
     "sha256": "e36566b8dcec7e3ced76946c04cd9a93398b5fd9268fb9aa369b9126888e34cf",
     "size_bytes": 16955068,
     "plugin_type": "core"
+  },
+  {
+    "category": "extension",
+    "name": "Geo Layer",
+    "version": "1.20.1",
+    "last_updated": "2026-11-30",
+    "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/GEOlayers_3_v1.20.1.zip",
+    "description": "",
+    "sha256": "c788a6b36c6f722e0750ec2640e61e71a55f723f96028eb659a28cc7932de255",
+    "size_bytes": 13579439
+  },
+  {
+    "id": "versioner",
+    "category": "script",
+    "name": "Versioner",
+    "version": "1.2",
+    "last_updated": "2026-11-30",
+    "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/Versioner-1.2.zip",
+    "sha256": "5557f3c8a1904a1a6276924f836ae44b2b3b7a3d9a39557f9b2491f81c1e50d5",
+    "size_bytes": 1805444
+  },
+  {
+    "id": "group-therapy",
+    "category": "plugin",
+    "name": "Group.Therapy",
+    "version": "4.2.2",
+    "last_updated": "2026-11-30",
+    "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/Group.Therapy-4.2.2.zip",
+    "sha256": "75ba64abfe7aa6324e45aa37ae1c88eff1795780eddade708658472af757d974",
+    "size_bytes": 907,
+    "plugin_type": "core"
+  },
+  {
+    "id": "ae-clouds",
+    "category": "plugin",
+    "name": "AE.Clouds",
+    "version": "1.0",
+    "last_updated": "2026-11-30",
+    "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/AE.Clouds.core-1.0.zip",
+    "sha256": "8c220e6927d33320a4759d1153bf1c18eda1effcd1ce052c977b85d31247a7f5",
+    "size_bytes": 10926488,
+    "plugin_type": "core"
+  },
+  {
+    "id": "brandmanager",
+    "category": "extension",
+    "name": "BrandManager",
+    "version": "1.0.1",
+    "last_updated": "2026-11-30",
+    "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/BrandManager-1.0.1.zip",
+    "sha256": "d4390e4ecebded8404492b7e3782a4fb93c1e2300ae9bc2dc4fa3a5ecae4bd3a",
+    "size_bytes": 1453234
+  },
+  {
+    "id": "compose",
+    "category": "plugin",
+    "name": "Compose",
+    "version": "1.0.1",
+    "last_updated": "2026-11-30",
+    "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/Compose-1.0.1.zip",
+    "sha256": "1b9ec9d7633764d0e8b7de6dea409d30a0e2938dabe04175c17ec21b656e6988",
+    "size_bytes": 421842,
+    "plugin_type": "aeplugin"
+  },
+  {
+    "id": "cutsync",
+    "category": "plugin",
+    "name": "CutSync",
+    "version": "1.3.2",
+    "last_updated": "2026-11-30",
+    "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/CutSync-1.3.2.zip",
+    "sha256": "9e6a392a2ecbff0f0ce9ea317489f932f8f940db9e1febe8b8e8a38580bb0648",
+    "size_bytes": 758807,
+    "plugin_type": "aeplugin"
+  },
+  {
+    "id": "diffracta",
+    "category": "plugin",
+    "name": "Diffracta",
+    "version": "1.0",
+    "last_updated": "2026-11-30",
+    "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/Diffracta.core-1.0.zip",
+    "sha256": "e5524fcd9e5525dd46dc0ab82a0771390509d0f1e2cb7b1e5166aab6f056c005",
+    "size_bytes": 11736204,
+    "plugin_type": "core"
+  },
+  {
+    "id": "flagship2",
+    "category": "plugin",
+    "name": "Flagship2",
+    "version": "2.0",
+    "last_updated": "2026-11-30",
+    "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/Flagship2.core-2.0.zip",
+    "sha256": "c31ab967ea3ac2d6638ef2ed41431039b1f32b10e1c4d87f408cded22058ca24",
+    "size_bytes": 3073201,
+    "plugin_type": "core"
+  },
+  {
+    "id": "justpaste",
+    "category": "extension",
+    "name": "JustPaste",
+    "version": "2.1.0",
+    "last_updated": "2026-11-30",
+    "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/JustPaste.v2.1.0.zip",
+    "sha256": "073abb8a533b39c7afe922819ccfdf923307012b9a3a22074e275f49eeb23f7f",
+    "size_bytes": 167242
+  },
+  {
+    "id": "linkmatte",
+    "category": "plugin",
+    "name": "LinkMatte",
+    "version": "1.0.1",
+    "last_updated": "2026-11-30",
+    "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/LinkMatte.core-1.0.1.zip",
+    "sha256": "eeb82a7479d43086d2277fbb5b3906dfea03c33fe89d54bd00dc7b4ade709b10",
+    "size_bytes": 451688,
+    "plugin_type": "core"
+  },
+  {
+    "id": "qr-drop",
+    "category": "plugin",
+    "name": "QR Drop",
+    "version": "1.0.1",
+    "last_updated": "2026-11-30",
+    "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/QR_Drop-1.0.1.zip",
+    "sha256": "5ffa011b49bb67b1b7042ad86dc358491dfbe675eb0c07ee2ade51d4234745a1",
+    "size_bytes": 6439713,
+    "plugin_type": "aeplugin"
+  },
+  {
+    "id": "sfxlab",
+    "category": "extension",
+    "name": "SFXLab",
+    "version": "0.0.1",
+    "last_updated": "2026-11-30",
+    "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/SFXLab.v0.0.1.zip",
+    "sha256": "4312ce4215342b66d9ae36701534677052b6886788f3e8bf11f85e14ed9091b1",
+    "size_bytes": 1500116
+  },
+  {
+    "id": "topograph",
+    "category": "plugin",
+    "name": "Topograph",
+    "version": "2.1.0",
+    "last_updated": "2026-11-30",
+    "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/Topograph.core-2.1.0.zip",
+    "sha256": "0d2e2aef43041eb81c2a82bd0f3260e1228d96e94071fe868854560b48ff4fea",
+    "size_bytes": 4143463,
+    "plugin_type": "core"
+  },
+  {
+    "id": "typeverb",
+    "category": "extension",
+    "name": "Typeverb",
+    "version": "1.2.6",
+    "last_updated": "2026-11-30",
+    "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/Typeverb.v1.2.6.zip",
+    "sha256": "349b9b6f2f8838df59801b81b507fe695b948443c5cb5326c0574156786f0679",
+    "size_bytes": 5460943
   }
 ]
