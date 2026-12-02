@@ -2797,17 +2797,6 @@
     "plugin_type": "core"
   },
   {
-    "id": "qr-drop",
-    "category": "plugin",
-    "name": "QR Drop",
-    "version": "1.0.1",
-    "last_updated": "2026-11-30",
-    "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/QR_Drop-1.0.1.zip",
-    "sha256": "5ffa011b49bb67b1b7042ad86dc358491dfbe675eb0c07ee2ade51d4234745a1",
-    "size_bytes": 6439713,
-    "plugin_type": "aeplugin"
-  },
-  {
     "id": "sfxlab",
     "category": "extension",
     "name": "SFXLab",
