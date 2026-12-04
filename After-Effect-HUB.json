@@ -775,17 +775,6 @@
     "size_bytes": 2236762
   },
   {
-    "id": "atlasparticles",
-    "category": "plugin",
-    "name": "AtlasParticles",
-    "version": "1.0.1",
-    "last_updated": "2026-11-01",
-    "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/AtlasParticles.core-1.0.1.zip",
-    "sha256": "cfb2f1b00c1f892a21bbf95b4a6429a59442ba10cdfcd91b17d259522fba3878",
-    "size_bytes": 411539,
-    "plugin_type": "core"
-  },
-  {
     "id": "centerline",
     "category": "plugin",
     "name": "CenterLine",
@@ -820,11 +809,11 @@
     "id": "dynamic-shadow-3",
     "category": "extension",
     "name": "Dynamic.Shadow.3",
-    "version": "1.2",
-    "last_updated": "2026-11-01",
-    "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/Dynamic.Shadow.3.v1.2.zip",
-    "sha256": "99bb5af889b425b2b97170cba6e411cb1a6bd3f936964fc6602c076a6d7c3f2b",
-    "size_bytes": 4312540
+    "version": "1.3",
+    "last_updated": "2026-12-04",
+    "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/Dynamic.Shadow.3.v1.3.zip",
+    "sha256": "ca4ee1e4016d8fa0500f37c70edb166eaee19000c734d860bf374856c0462f54",
+    "size_bytes": 113781952
   },
   {
     "id": "fluid",
@@ -1434,16 +1423,6 @@
     "plugin_type": "core"
   },
   {
-    "id": "cyclops-4-0-0",
-    "category": "extension",
-    "name": "Cyclops",
-    "version": "4.0.1",
-    "last_updated": "2026-11-12",
-    "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/Cyclops-4.0.1.zip",
-    "sha256": "19e662af28a93a83cbe586dc6a2808b63ba582d58abce389adf0e2d21622fdd6",
-    "size_bytes": 7973415
-  },
-  {
     "id": "comp-resizer",
     "category": "extension",
     "name": "Comp Resizer",
@@ -1980,17 +1959,6 @@
     "size_bytes": 1274526
   },
   {
-    "id": "cosmic",
-    "category": "plugin",
-    "name": "Cosmic",
-    "version": "1.1.0",
-    "last_updated": "2026-11-19",
-    "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/Cosmic.core-1.1.0.zip",
-    "sha256": "1f58b4d746ba7027bca31b4cf2088d2531f263b3ecb2ea65768a636d082d326d",
-    "size_bytes": 415211,
-    "plugin_type": "core"
-  },
-  {
     "id": "lockdown-core",
     "category": "plugin",
     "name": "Lockdown",
@@ -2342,11 +2310,11 @@
     "id": "meander",
     "category": "plugin",
     "name": "Meander",
-    "version": "1.0.0",
-    "last_updated": "2026-11-21",
-    "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/Meander.core-1.0.0.zip",
-    "sha256": "e67a171e4754051bd502d7a63a1260a791566e86703f9b1abde1a4cf2fc5c6e7",
-    "size_bytes": 3374546,
+    "version": "1.1.0",
+    "last_updated": "2026-12-04",
+    "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/Meander.core-1.1.0.zip",
+    "sha256": "ba3c7b803c0d75cfdeb19fe0e1fe9966d558e2c619a9531de2be3f4fbb14ac50",
+    "size_bytes": 314230,
     "plugin_type": "core"
   },
   {
@@ -2531,27 +2499,6 @@
     "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/xCloner-1.4.2.zip",
     "sha256": "1dc220e7beb08225c40326f0c74f5b6d72fea97a4ff92d1e5824ff50d8995842",
     "size_bytes": 212385,
-    "plugin_type": "aeplugin"
-  },
-  {
-    "id": "atlas",
-    "category": "extension",
-    "name": "Atlas",
-    "version": "1.2.1",
-    "last_updated": "2026-11-23",
-    "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/Atlas_v1.2.1.zip",
-    "sha256": "943f68d5789db2f6c46f3e14e103743e9a7e6b9e1bc6556116d7ac0a48461625",
-    "size_bytes": 50457582
-  },
-  {
-    "id": "atlasparticle",
-    "category": "plugin",
-    "name": "AtlasParticle",
-    "version": "1.2.1",
-    "last_updated": "2026-11-23",
-    "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/AtlasParticle-1.2.1.zip",
-    "sha256": "a4a75fcad49f69224118cbd035424424c2431fed66a8450a337759622231c057",
-    "size_bytes": 462390,
     "plugin_type": "aeplugin"
   },
   {
@@ -2826,5 +2773,99 @@
     "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/Typeverb.v1.2.6.zip",
     "sha256": "349b9b6f2f8838df59801b81b507fe695b948443c5cb5326c0574156786f0679",
     "size_bytes": 5460943
+  },
+  {
+    "id": "atlasparticles",
+    "category": "plugin",
+    "name": "AtlasParticles",
+    "version": "1.3.3",
+    "last_updated": "2026-12-04",
+    "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/AtlasParticles.core-1.3.3.zip",
+    "sha256": "01d380d63f08ac7cdcaefd01b76c5a941e05298a03678262b0bc648160200b64",
+    "size_bytes": 462387,
+    "plugin_type": "core"
+  },
+  {
+    "id": "cyclops-4-0-0",
+    "category": "extension",
+    "name": "Cyclops",
+    "version": "4.0.2",
+    "last_updated": "2026-12-04",
+    "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/Cyclops.4.0.2.zip",
+    "sha256": "35395696774fed6d0a18250ef2ff0a69e86a2c921d30b7ca27cecbf46ed26f0f",
+    "size_bytes": 8018612
+  },
+  {
+    "id": "cosmic",
+    "category": "plugin",
+    "name": "Cosmic",
+    "version": "1.1.1",
+    "last_updated": "2026-12-04",
+    "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/Cosmic.core-1.1.1.zip",
+    "sha256": "d31f17fcfa32ac12ad73a9905210d5db1fbdc6912ce3e4fe9d0a951f58d45b99",
+    "size_bytes": 415505,
+    "plugin_type": "core"
+  },
+  {
+    "id": "atlas",
+    "category": "extension",
+    "name": "Atlas",
+    "version": "1.3.3",
+    "last_updated": "2026-12-04",
+    "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/Atlas.v1.3.3.zip",
+    "sha256": "c05a7c272fd1e4278f9ef48948332acd63617e03fe4000a38eed8c1feb33711c",
+    "size_bytes": 50609524
+  },
+  {
+    "id": "clank-bank",
+    "category": "extension",
+    "name": "Clank.Bank",
+    "version": "1.0.0",
+    "last_updated": "2026-12-04",
+    "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/Clank.Bank.V1.0.0.zip",
+    "sha256": "b6600a50479df8118275f603ff048cdbbfe88c2ea5bafa46f6dfee3a746deb7d",
+    "size_bytes": 1065811
+  },
+  {
+    "id": "flick",
+    "category": "extension",
+    "name": "Flick",
+    "version": "1.0",
+    "last_updated": "2026-12-04",
+    "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/Flick.V1.0.zip",
+    "sha256": "91f108eec79ed05a168519e7cc77c11422f9a3cb325c00e1cf11d8248e96a4f2",
+    "size_bytes": 2269512
+  },
+  {
+    "id": "gridengine",
+    "category": "plugin",
+    "name": "GridEngine",
+    "version": "1.1.0",
+    "last_updated": "2026-12-04",
+    "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/GridEngine.core-1.1.0.zip",
+    "sha256": "e902a1e5b9ac1feaecd81028db5de99b955109f6d079a2617c85f0a8b1a3f20e",
+    "size_bytes": 1936214,
+    "plugin_type": "core"
+  },
+  {
+    "id": "motion-reaction-2",
+    "category": "extension",
+    "name": "Motion.Reaction.2",
+    "version": "1.2",
+    "last_updated": "2026-12-04",
+    "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/Motion.Reaction.2.v1.2.zip",
+    "sha256": "69594f33ca227d7d74ff7f10a08aabc41edaa98b3fc3f2d93f146f22b65c9485",
+    "size_bytes": 40481263
+  },
+  {
+    "id": "tapeify",
+    "category": "plugin",
+    "name": "Tapeify",
+    "version": "1.2.0",
+    "last_updated": "2026-12-04",
+    "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/Tapeify.core-1.2.0.zip",
+    "sha256": "915167dc838af0100b61453f47fa72bc17f94c3d7ed1f17c60717193b9490c77",
+    "size_bytes": 2749351,
+    "plugin_type": "core"
   }
 ]
