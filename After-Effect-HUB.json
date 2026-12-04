@@ -2867,5 +2867,16 @@
     "sha256": "915167dc838af0100b61453f47fa72bc17f94c3d7ed1f17c60717193b9490c77",
     "size_bytes": 2749351,
     "plugin_type": "core"
+  },
+  {
+    "id": "artefact-lab",
+    "category": "plugin",
+    "name": "ARTEFACT.LAB",
+    "version": "261130.1",
+    "last_updated": "2026-12-04",
+    "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/ARTEFACT.LAB.core-261130.1.zip",
+    "sha256": "12ef45515bba05963f067431f75342a8df37cb0fbb34ff0998dc0aca13fa0559",
+    "size_bytes": 155170234,
+    "plugin_type": "core"
   }
 ]
