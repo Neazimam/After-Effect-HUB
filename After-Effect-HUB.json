@@ -56,17 +56,6 @@
   },
   {
     "category": "plugin",
-    "name": "PixelSorter",
-    "version": "4.2.3",
-    "last_updated": "2026-10-30",
-    "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/PixelSorter4.zip",
-    "plugin_type": "aeplugin",
-    "description": "",
-    "sha256": "c5ef09b1fd389b622980eb24c4714a71b5aca4f66d3237f11458181168b9da25",
-    "size_bytes": 1706743
-  },
-  {
-    "category": "plugin",
     "name": "Signal",
     "version": "2.3",
     "last_updated": "2026-10-31",
@@ -773,17 +762,6 @@
     "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/Aescripts.Textlab.Pro-1.0.zip",
     "sha256": "d3895f0da55eeb3350d061f0611fbf8668db09c64ed0d301a24b687a21f605ea",
     "size_bytes": 2236762
-  },
-  {
-    "id": "centerline",
-    "category": "plugin",
-    "name": "CenterLine",
-    "version": "1.0",
-    "last_updated": "2026-11-01",
-    "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/CenterLine.core-1.0.zip",
-    "sha256": "adc6e77b492cf4e6d97ac038060f80df66598363f006bda89f45b556e182029c",
-    "size_bytes": 238710,
-    "plugin_type": "core"
   },
   {
     "id": "reach-pro",
@@ -2877,6 +2855,133 @@
     "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/ARTEFACT.LAB.core-261130.1.zip",
     "sha256": "12ef45515bba05963f067431f75342a8df37cb0fbb34ff0998dc0aca13fa0559",
     "size_bytes": 155170234,
+    "plugin_type": "core"
+  },
+  {
+    "id": "centerline",
+    "category": "plugin",
+    "name": "CenterLine",
+    "version": "1.0.5",
+    "last_updated": "2026-12-07",
+    "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/CenterLine.core-1.0.5.zip",
+    "sha256": "d5f40e45efe9d5060191f940715a6c960a5b67ce928501d41cd4a0c17d79eb71",
+    "size_bytes": 333011,
+    "plugin_type": "core"
+  },
+  {
+    "id": "composite-it",
+    "category": "plugin",
+    "name": "Composite.it",
+    "version": "1.0.4",
+    "last_updated": "2026-12-07",
+    "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/Composite.it.core-1.0.4.zip",
+    "sha256": "ecaf8b9afb8a5b55fe2589920183e6b18090129160e03edb6b50909953cb1b46",
+    "size_bytes": 345116,
+    "plugin_type": "core"
+  },
+  {
+    "id": "diffracta-pinhole",
+    "category": "plugin",
+    "name": "Diffracta.Pinhole",
+    "version": "1.0.4",
+    "last_updated": "2026-12-07",
+    "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/Diffracta.Pinhole.core-1.0.4.zip",
+    "sha256": "11f2cd95f99713d0129b392219381c1a8f382eaf52bd83dc9efd04ca427adbd4",
+    "size_bytes": 11035682,
+    "plugin_type": "core"
+  },
+  {
+    "id": "easy-write-on",
+    "category": "extension",
+    "name": "Easy.Write On",
+    "version": "1.1.0",
+    "last_updated": "2026-12-07",
+    "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/Easy.Write-On-1.1.0.zip",
+    "sha256": "a5f701193677b966fce8bc0465c0e3fdfee151386afae0a4e54507254a367387",
+    "size_bytes": 964714
+  },
+  {
+    "id": "flowuv",
+    "category": "plugin",
+    "name": "FlowUV",
+    "version": "1.0",
+    "last_updated": "2026-12-07",
+    "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/FlowUV.core-1.0.zip",
+    "sha256": "6d46c6bb0d84edce6c2132e0dcb2eefa7a180e9262327f107cdadeecf4b48442",
+    "size_bytes": 719032,
+    "plugin_type": "core"
+  },
+  {
+    "id": "handoff-pro",
+    "category": "extension",
+    "name": "Handoff.Pro",
+    "version": "1.1.0",
+    "last_updated": "2026-12-07",
+    "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/Handoff.Pro.V1.1.0.zip",
+    "sha256": "70771b76bfde7035ac650f473171644c08c44124a8cc3eb8621eba5e50f19893",
+    "size_bytes": 2108456
+  },
+  {
+    "id": "keyframe-foley",
+    "category": "script",
+    "name": "Keyframe Foley",
+    "version": "1.0",
+    "last_updated": "2026-12-07",
+    "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/Keyframe_Foley-1.0.zip",
+    "sha256": "ba4b3d24532452b264c3cd4ae3660158648a7cbc8122c7669cc51ec6ac1af93f",
+    "size_bytes": 9753796
+  },
+  {
+    "id": "pixelsorter",
+    "category": "plugin",
+    "name": "PixelSorter",
+    "version": "4.2.22",
+    "last_updated": "2026-12-07",
+    "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/PixelSorter.core-4.2.22.zip",
+    "sha256": "adef3df6383100a51dfb32351542080d0f1498e453ef6f094d8c12bad22d8f83",
+    "size_bytes": 1737641,
+    "plugin_type": "core"
+  },
+  {
+    "id": "render-replacer",
+    "category": "script",
+    "name": "Render.Replacer",
+    "version": "1.487",
+    "last_updated": "2026-12-07",
+    "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/Render.Replacer-1.487.zip",
+    "sha256": "c3467600a537736a935ad9eb62a8fed476c1226d821b2930ccc43960291286ef",
+    "size_bytes": 717703
+  },
+  {
+    "id": "scatter3d",
+    "category": "script",
+    "name": "Scatter3D",
+    "version": "1.0.0",
+    "last_updated": "2026-12-07",
+    "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/Scatter3D.zip",
+    "sha256": "a85be9d415c1c83bcd2deaed962d31da036801676438b4ea66e6fefbfd92177b",
+    "size_bytes": 850192
+  },
+  {
+    "id": "vl-maskoffsetfx",
+    "category": "plugin",
+    "name": "VL MaskOffsetFX",
+    "version": "1.3.1",
+    "last_updated": "2026-12-07",
+    "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/VL_MaskOffsetFX.core-1.3.1.zip",
+    "sha256": "4075faede072a9c2c55acfe53628a3c0da57654124718665e7a6ceb26479e5ef",
+    "size_bytes": 671717,
+    "plugin_type": "core"
+  },
+  {
+    "id": "volject",
+    "category": "plugin",
+    "name": "Volject",
+    "version": "1.0",
+    "last_updated": "2026-12-07",
+    "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/Volject.core-1.0.zip",
+    "sha256": "df346af44e8a015781d184e85e8c437a3811b9a39f9c453a0a89ee2faeb4a289",
+    "size_bytes": 905013,
     "plugin_type": "core"
   }
 ]
