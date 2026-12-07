@@ -2983,5 +2983,15 @@
     "sha256": "df346af44e8a015781d184e85e8c437a3811b9a39f9c453a0a89ee2faeb4a289",
     "size_bytes": 905013,
     "plugin_type": "core"
+  },
+  {
+    "id": "aep-transplant",
+    "category": "extension",
+    "name": "AEP.Transplant",
+    "version": "1.5.0",
+    "last_updated": "2026-12-07",
+    "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/AEP.Transplant-1.5.0.zip",
+    "sha256": "6745008ddd242bf476925151acfd44590280222f6c201ac5ddc62ec086165856",
+    "size_bytes": 34634975
   }
 ]
