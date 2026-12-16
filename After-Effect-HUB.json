@@ -1527,17 +1527,6 @@
     "plugin_type": "aeplugin"
   },
   {
-    "id": "mo3d",
-    "category": "plugin",
-    "name": "MO3D",
-    "version": "1.0.0",
-    "last_updated": "2026-11-13",
-    "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/MO3D.zip",
-    "sha256": "4297b8d386fd662d07a59d95021557a773a1b99240554255762c1d5a12104b36",
-    "size_bytes": 12089413,
-    "plugin_type": "aeplugin"
-  },
-  {
     "id": "toothpaste",
     "category": "extension",
     "name": "ToothPaste",
@@ -3136,5 +3125,90 @@
     "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/pt_FrameRestorer-2.3.zip",
     "sha256": "b8bb2400eab7116ec290c5699cebf25ef6f69c680cf8b479629c373bc02e0222",
     "size_bytes": 709509
+  },
+  {
+    "id": "mo3d",
+    "category": "plugin",
+    "name": "MO3D",
+    "version": "1.1",
+    "last_updated": "2026-12-16",
+    "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/MO3D.core-1.1.zip",
+    "sha256": "753f82d9035885b3404b44f7badc093c558954fa4715d58c6e279fca879ab7a2",
+    "size_bytes": 10055062,
+    "plugin_type": "core"
+  },
+  {
+    "id": "aipointtracker",
+    "category": "plugin",
+    "name": "AIPointTracker",
+    "version": "1.0",
+    "last_updated": "2026-12-16",
+    "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/AIPointTracker.core-1.0.zip",
+    "sha256": "a8679160c0141db9ab1a8a31377454aca2b17c20a0383d48f9ff0d187b3965aa",
+    "size_bytes": 15855213,
+    "plugin_type": "core"
+  },
+  {
+    "id": "clipboardpaste",
+    "category": "plugin",
+    "name": "ClipboardPaste",
+    "version": "1.0",
+    "last_updated": "2026-12-16",
+    "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/ClipboardPaste.core-1.0.zip",
+    "sha256": "05d572c1ab3d60aa50b3fb891499554b6b4e522704c12e24e94604cfc715bcdc",
+    "size_bytes": 255697,
+    "plugin_type": "core"
+  },
+  {
+    "id": "ko-lanestroke",
+    "category": "plugin",
+    "name": "KO LaneStroke",
+    "version": "1.0",
+    "last_updated": "2026-12-16",
+    "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/KO_LaneStroke.core-1.0.zip",
+    "sha256": "6ec466786a1aa95585226d19c2b2b3e8539631b5f47fc1af6ef4b25f8cb2e3dd",
+    "size_bytes": 770803,
+    "plugin_type": "core"
+  },
+  {
+    "id": "motion-brand-rules",
+    "category": "script",
+    "name": "Motion Brand Rules",
+    "version": "1.0",
+    "last_updated": "2026-12-16",
+    "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/Motion_Brand_Rules-1.0.zip",
+    "sha256": "e48243eb5dddcf0b159f8806c85072a0b8cdf76d6597b6f71a4a6af77a9f33b2",
+    "size_bytes": 677074
+  },
+  {
+    "id": "potato-aim",
+    "category": "extension",
+    "name": "Potato aim",
+    "version": "1.0.21",
+    "last_updated": "2026-12-16",
+    "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/Potato_aim_v1.0.21.zip",
+    "sha256": "440dc7a7c7e14802676ada89da425f105c75afccd00b49963792801835676684",
+    "size_bytes": 16473308
+  },
+  {
+    "id": "branchify",
+    "category": "extension",
+    "name": "branchify",
+    "version": "1.0.1",
+    "last_updated": "2026-12-16",
+    "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/branchify-1.0.1.zip",
+    "sha256": "d8c71278996084c6d4a65995ad742fbc74380fc1bd767755cd82a3a0ce7ad4da",
+    "size_bytes": 59273705
+  },
+  {
+    "id": "overdrive",
+    "category": "plugin",
+    "name": "overdrive",
+    "version": "1.0.1",
+    "last_updated": "2026-12-16",
+    "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/overdrive.core-1.0.1.zip",
+    "sha256": "40245e15e8b6a368f94f471b1d46a1b516a6b93c452221380799eaaa8e53adf1",
+    "size_bytes": 1440588,
+    "plugin_type": "core"
   }
 ]
