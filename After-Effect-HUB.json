@@ -1,28 +1,6 @@
 [
   {
     "category": "plugin",
-    "name": "AE DeepGlow",
-    "version": "1.1.1",
-    "last_updated": "2026-10-31",
-    "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/Aescripts.Deep.Glow.2.v1.1.1.zip",
-    "plugin_type": "aeplugin",
-    "description": "",
-    "sha256": "5e91f2d5e2df8c9853263c64f41e7b45e563d00241b451d32e3adf4dac2cb1a8",
-    "size_bytes": 1586946
-  },
-  {
-    "category": "plugin",
-    "name": "Auto Fill V",
-    "version": "2",
-    "last_updated": "2026-10-30",
-    "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/AutoFill2.zip",
-    "plugin_type": "aeplugin",
-    "description": "",
-    "sha256": "0add164a52e08eabc7d498a4d733ece8ffa55016b00cfcc184b3c0a0f8251c9c",
-    "size_bytes": 730893
-  },
-  {
-    "category": "plugin",
     "name": "Chromabba",
     "version": "1.4.3",
     "last_updated": "2026-10-30",
@@ -869,17 +847,6 @@
     "plugin_type": "core"
   },
   {
-    "id": "flowr-core",
-    "category": "plugin",
-    "name": "Flowr",
-    "version": "1.1",
-    "last_updated": "2026-11-21",
-    "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/Flowr.core-1.1.zip",
-    "sha256": "e31a4ddbfbd7dac73755a196a6246ddc215a75ee499c5000a8994c101bc71058",
-    "size_bytes": 2426407,
-    "plugin_type": "core"
-  },
-  {
     "id": "putty-core",
     "category": "plugin",
     "name": "Putty",
@@ -1079,16 +1046,6 @@
     "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/VocalSplitter_v0.0.2.zip",
     "sha256": "4da2d53d1a076fa61b3c12273b8f5d471383d2990878eb34fbbed0f1cc34ea6d",
     "size_bytes": 387760568
-  },
-  {
-    "id": "kease-v2-4-1",
-    "category": "extension",
-    "name": "Kease",
-    "version": "2.4.3",
-    "last_updated": "2026-11-07",
-    "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/Kease.V2.4.3.zip",
-    "sha256": "6ae3661e8e9d4f08a74119ed368b0083ae650a24df48de2a4828c68936176e11",
-    "size_bytes": 1390489
   },
   {
     "id": "glasser",
@@ -1475,24 +1432,24 @@
     "plugin_type": "aeplugin"
   },
   {
-    "id": "autocrop",
+    "id": "auto-crop",
     "category": "script",
-    "name": "AutoCrop",
-    "version": "3.2.1.1",
-    "last_updated": "2026-11-13",
-    "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/AutoCrop-3.2.1.1.zip",
-    "sha256": "a69c5bf3ae7747779bf36d18dbdb4fd7dde046e66bcde603a63b2a5b335fb8c5",
+    "name": "Auto.Crop",
+    "version": "3.2.1.2",
+    "last_updated": "2026-12-24",
+    "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/Auto.Crop-3.2.1.2.zip",
+    "sha256": "405861ef2876760b5f4045e0d0bdda337bed6eea62353d1a4a4eaf0b50411079",
     "size_bytes": 5962
   },
   {
     "id": "auto-crop",
     "category": "plugin",
     "name": "Auto Crop",
-    "version": "3.2.1.1",
-    "last_updated": "2026-11-13",
-    "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/Auto_Crop.core-3.2.1.1.zip",
-    "sha256": "a0596111bb2b30cfdfdf54fd6332fab86ce4503c65c85474e18736471984f164",
-    "size_bytes": 155276,
+    "version": "3.2.1.2",
+    "last_updated": "2026-12-24",
+    "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/Auto_Crop.core-3.2.1.2.zip",
+    "sha256": "4b969d6bbfb119e955b78da76979455fcaae50882041fe520d319491620d142e",
+    "size_bytes": 162398,
     "plugin_type": "core"
   },
   {
@@ -2160,11 +2117,11 @@
     "id": "candysomnia",
     "category": "plugin",
     "name": "Candysomnia",
-    "version": "1.0",
-    "last_updated": "2026-11-21",
-    "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/Candysomnia.core-1.0.zip",
-    "sha256": "a4c1507461565087048583435c87e1b78b0abda9550c0e2a629a181756c7de47",
-    "size_bytes": 5470798,
+    "version": "1.1.3",
+    "last_updated": "2026-12-24",
+    "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/Candysomnia.core-1.1.3.zip",
+    "sha256": "8435a3ee016882b7a4a33ce57c0238b5070373a87df8f85b1587ca9dcd7332c2",
+    "size_bytes": 10437670,
     "plugin_type": "core"
   },
   {
@@ -2413,17 +2370,6 @@
     "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/Vectory.core-1.0.zip",
     "sha256": "3e67bd97506348bf907c87f62d38682661b7547b3c609c378141058f84f6e51d",
     "size_bytes": 176985,
-    "plugin_type": "core"
-  },
-  {
-    "id": "volna",
-    "category": "plugin",
-    "name": "Volna",
-    "version": "2.3",
-    "last_updated": "2026-11-21",
-    "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/Volna.core-2.3.zip",
-    "sha256": "f4465cb746448c1ee9cd3e0e5075c0f2570aa8d439a7eeb502b353dc35d46053",
-    "size_bytes": 889180,
     "plugin_type": "core"
   },
   {
@@ -2813,17 +2759,6 @@
     "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/ARTEFACT.LAB.core-261130.1.zip",
     "sha256": "12ef45515bba05963f067431f75342a8df37cb0fbb34ff0998dc0aca13fa0559",
     "size_bytes": 155170234,
-    "plugin_type": "core"
-  },
-  {
-    "id": "centerline",
-    "category": "plugin",
-    "name": "CenterLine",
-    "version": "1.0.5",
-    "last_updated": "2026-12-07",
-    "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/CenterLine.core-1.0.5.zip",
-    "sha256": "d5f40e45efe9d5060191f940715a6c960a5b67ce928501d41cd4a0c17d79eb71",
-    "size_bytes": 333011,
     "plugin_type": "core"
   },
   {
@@ -3283,5 +3218,206 @@
     "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/Revision_Conform-1.0.zip",
     "sha256": "e2c4a7f01cc3c26a85913e00ff7761b667968ccc000cb5e92cea15724047c109",
     "size_bytes": 677853
+  },
+  {
+    "id": "flowr-core",
+    "category": "plugin",
+    "name": "Flowr",
+    "version": "1.2.0",
+    "last_updated": "2026-12-24",
+    "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/Flowr.core-1.2.0.zip",
+    "sha256": "528ee49ce66994ea35c7939b41427c1c2b0e8349506f11f8350e3f2fad855a53",
+    "size_bytes": 2853631,
+    "plugin_type": "core"
+  },
+  {
+    "id": "kease-v2-4-1",
+    "category": "extension",
+    "name": "Kease",
+    "version": "2.5.2",
+    "last_updated": "2026-12-24",
+    "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/Kease.V2.5.2.zip",
+    "sha256": "1f04d7477c9ce35700102e404d3f0b34d0232b3ea060faa1644aadfbb7db7c06",
+    "size_bytes": 1389894
+  },
+  {
+    "id": "volna",
+    "category": "plugin",
+    "name": "Volna",
+    "version": "2.6.0",
+    "last_updated": "2026-12-24",
+    "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/Volna.core-2.6.0.zip",
+    "sha256": "a11e44d4875efd49f079c9a1afdea2bc3dd3fd71a7ac4b588f56b6a1ca51eec9",
+    "size_bytes": 933138,
+    "plugin_type": "core"
+  },
+  {
+    "id": "centerline",
+    "category": "plugin",
+    "name": "CenterLine",
+    "version": "2.0",
+    "last_updated": "2026-12-24",
+    "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/CenterLine.core-2.0.zip",
+    "sha256": "4e3a2a9c205395651292d3fd0d39fef69ae5ee6f2ff84720a2e8b4c43bc006d6",
+    "size_bytes": 354133,
+    "plugin_type": "core"
+  },
+  {
+    "id": "after-burner",
+    "category": "plugin",
+    "name": "After.Burner",
+    "version": "1.0",
+    "last_updated": "2026-12-24",
+    "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/After.Burner.core-1.0.zip",
+    "sha256": "8f4bb10612d7ce9cdf29a7f61701929703932fb196ee0387bd1919736a47db3c",
+    "size_bytes": 4210544,
+    "plugin_type": "core"
+  },
+  {
+    "id": "audiofx",
+    "category": "plugin",
+    "name": "AudioFx",
+    "version": "1.0",
+    "last_updated": "2026-12-24",
+    "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/AudioFx.core-1.0.zip",
+    "sha256": "c6fe709eb0ac963c87d2638720bcfd0f697379a99c53bed0b7af67cf98695642",
+    "size_bytes": 420978,
+    "plugin_type": "core"
+  },
+  {
+    "id": "autofill",
+    "category": "plugin",
+    "name": "AutoFill",
+    "version": "2",
+    "last_updated": "2026-12-24",
+    "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/AutoFill.2.zip",
+    "sha256": "dd189eac7d736e83a844b5df4289c305d562fb0d8c1e4ee17dd2ddbbfa290736",
+    "size_bytes": 759616,
+    "plugin_type": "aeplugin"
+  },
+  {
+    "id": "cartoon-moblur",
+    "category": "plugin",
+    "name": "Cartoon.Moblur",
+    "version": "1.6.3.1",
+    "last_updated": "2026-12-24",
+    "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/Cartoon.Moblur.core-1.6.3.1.zip",
+    "sha256": "f38d153559a8ccd3569b71131f514c46f994268cb7255e723522f9b75a1313db",
+    "size_bytes": 243214,
+    "plugin_type": "core"
+  },
+  {
+    "id": "cleanup-master",
+    "category": "script",
+    "name": "Cleanup.Master",
+    "version": "1.5.0",
+    "last_updated": "2026-12-24",
+    "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/Cleanup.Master-1.5.0.zip",
+    "sha256": "8cfffa0fe98153a925cb75a8b1648650aafb51ed928f4a00434324eb8911f83b",
+    "size_bytes": 1070527
+  },
+  {
+    "id": "deep-glow-2",
+    "category": "plugin",
+    "name": "Deep.Glow.2",
+    "version": "1.1.3",
+    "last_updated": "2026-12-24",
+    "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/Deep.Glow.2.core-1.1.3.zip",
+    "sha256": "41a8e6741c19254f633e8dba7392e76fd2e326df28fa9c37d1798d6bf5740cc5",
+    "size_bytes": 1603346,
+    "plugin_type": "core"
+  },
+  {
+    "id": "dublab",
+    "category": "extension",
+    "name": "DubLab",
+    "version": "0.0.1",
+    "last_updated": "2026-12-24",
+    "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/DubLab.v0.0.1.zip",
+    "sha256": "6f87afb3b75782e38df2a13875c7e91684fbbd604aab2130ed704d1dc5c0ad93",
+    "size_bytes": 1123600
+  },
+  {
+    "id": "fraction",
+    "category": "script",
+    "name": "Fraction",
+    "version": "1.2.0",
+    "last_updated": "2026-12-24",
+    "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/Fraction-1.2.0.zip",
+    "sha256": "35fa84567ea342594ee87722c1307690efe49953a49245efa58084f5fff5f155",
+    "size_bytes": 710131
+  },
+  {
+    "id": "grade-navigator",
+    "category": "extension",
+    "name": "Grade.Navigator",
+    "version": "1.0.0",
+    "last_updated": "2026-12-24",
+    "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/Grade.Navigator.V1.0.0.zip",
+    "sha256": "d2cade0757c947afcabf35a3cc306e663025e7488d2d77040e29ce65ba4c16f8",
+    "size_bytes": 1007710
+  },
+  {
+    "id": "mp4-alpha-converter",
+    "category": "script",
+    "name": "MP4+Alpha.Converter",
+    "version": "2.0",
+    "last_updated": "2026-12-24",
+    "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/MP4%2BAlpha.Converter-2.0.zip",
+    "sha256": "95806a0a212a2837b5f82a9f08ddd841e3e822c84e3eae6b67dbf8b24a839465",
+    "size_bytes": 704451
+  },
+  {
+    "id": "nebulamotion-interference",
+    "category": "plugin",
+    "name": "NebulaMotion Interference",
+    "version": "1.0",
+    "last_updated": "2026-12-24",
+    "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/NebulaMotion_Interference.core-1.0.zip",
+    "sha256": "92e64145dd36362ae0681e10ce8c5480b8e5a1957e9869020d3d64903486b08b",
+    "size_bytes": 627420,
+    "plugin_type": "core"
+  },
+  {
+    "id": "pure-color-transform",
+    "category": "extension",
+    "name": "Pure.Color.Transform",
+    "version": "1.0.0",
+    "last_updated": "2026-12-24",
+    "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/Pure.Color.Transform.V1.0.0.zip",
+    "sha256": "5ebf76aca9883251d52d7b1d64f9aecbd1a729376e9447050aefaa4f4694e947",
+    "size_bytes": 67181601
+  },
+  {
+    "id": "purecolortransform",
+    "category": "plugin",
+    "name": "PureColorTransform",
+    "version": "1.0",
+    "last_updated": "2026-12-24",
+    "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/PureColorTransform.core-1.0.zip",
+    "sha256": "6addc119357fd734b066e01a10ccdff180e78c6d4708d773f33cbbb23f9f5213",
+    "size_bytes": 272763,
+    "plugin_type": "core"
+  },
+  {
+    "id": "splash",
+    "category": "extension",
+    "name": "Splash",
+    "version": "1.6.0",
+    "last_updated": "2026-12-24",
+    "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/Splash.v1.6.0.zip",
+    "sha256": "b009f6581c7c3f3dcc08e7beeba916f5dc3371e0595941151d4781a4e0b8c021",
+    "size_bytes": 993454
+  },
+  {
+    "id": "textbox2",
+    "category": "plugin",
+    "name": "TextBox2",
+    "version": "1.2.7",
+    "last_updated": "2026-12-24",
+    "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/TextBox2.core-1.2.7.zip",
+    "sha256": "a41962d2746a8c2172a9dc546dd4a1eff1a251fafcb9290c86a1eb0b82183ebe",
+    "size_bytes": 555385,
+    "plugin_type": "core"
   }
 ]
