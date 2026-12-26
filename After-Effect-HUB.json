@@ -25,23 +25,12 @@
     "id": "lightsweeppro",
     "category": "plugin",
     "name": "LightSweepPro",
-    "version": "2.1.2",
-    "last_updated": "2026-11-06",
-    "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/LightSweepPro.core-2.1.2.zip",
-    "sha256": "f6bfaf1d5426c758535ddf4f39447ff2b139141eefda6b51af894bac8cf80412",
-    "size_bytes": 229587,
+    "version": "2.2.0",
+    "last_updated": "2026-12-26",
+    "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/LightSweepPro.core-2.2.0.zip",
+    "sha256": "de656da5b579eb21d4bed9386dfaff1eec62712c727fd54b9ba24f97bbb15e85",
+    "size_bytes": 301973,
     "plugin_type": "core"
-  },
-  {
-    "category": "plugin",
-    "name": "Signal",
-    "version": "2.3",
-    "last_updated": "2026-10-31",
-    "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/signal1.2.3.zip",
-    "plugin_type": "core",
-    "description": "",
-    "sha256": "752f3e54e12d5fcc087b7a8bc47b5af852d150bd93a317d2b5b4a7c0de86241e",
-    "size_bytes": 322185
   },
   {
     "category": "plugin",
@@ -183,16 +172,6 @@
     "description": "",
     "sha256": "979867c6b037787a9afc5a9d1a466618d0781826119dd9d74b4a21291ab374bd",
     "size_bytes": 4957996
-  },
-  {
-    "category": "extension",
-    "name": "drAEw",
-    "version": "1.0.016",
-    "last_updated": "2026-10-30",
-    "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/drAEw.v1.0.016.zip",
-    "description": "",
-    "sha256": "6af08213012f1b8e132080e51f0630432eaf858d2765d07b4c247f4d9c92ed41",
-    "size_bytes": 5112637
   },
   {
     "category": "extension",
@@ -776,11 +755,11 @@
     "id": "glaze",
     "category": "plugin",
     "name": "Glaze",
-    "version": "1.1.0",
-    "last_updated": "2026-12-11",
-    "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/Glaze.core-1.1.0.zip",
-    "sha256": "e968e8ed408983ca8bf3986befa89e20ec4d27e362978887471cdb78a4a40021",
-    "size_bytes": 6630670,
+    "version": "1.1.1",
+    "last_updated": "2026-12-26",
+    "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/Glaze.core-1.1.1.zip",
+    "sha256": "2c078b9e3178130cf33e2b4bfacd3b5c589d90e02482012de6734dc57853c380",
+    "size_bytes": 6659313,
     "plugin_type": "core"
   },
   {
@@ -2888,27 +2867,6 @@
     "size_bytes": 34634975
   },
   {
-    "id": "atlasparticles",
-    "category": "plugin",
-    "name": "AtlasParticles",
-    "version": "1.4.0",
-    "last_updated": "2026-12-11",
-    "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/AtlasParticles.core-1.4.0.zip",
-    "sha256": "357ea97388317448e9c19e13ed754874389837546cdab1f38892c72f57e855e4",
-    "size_bytes": 462392,
-    "plugin_type": "core"
-  },
-  {
-    "id": "atlas",
-    "category": "extension",
-    "name": "Atlas",
-    "version": "1.4.0",
-    "last_updated": "2026-12-11",
-    "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/Atlas_v1.4.0.zip",
-    "sha256": "b0ce5e38dd66120af929dbd5d270dc63ac482a1e0999d22c456d256f838269ab",
-    "size_bytes": 50851221
-  },
-  {
     "id": "boringdashes",
     "category": "script",
     "name": "BoringDashes",
@@ -3088,11 +3046,11 @@
     "id": "ko-lanestroke",
     "category": "plugin",
     "name": "KO LaneStroke",
-    "version": "1.0",
-    "last_updated": "2026-12-16",
-    "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/KO_LaneStroke.core-1.0.zip",
-    "sha256": "6ec466786a1aa95585226d19c2b2b3e8539631b5f47fc1af6ef4b25f8cb2e3dd",
-    "size_bytes": 770803,
+    "version": "1.0.1",
+    "last_updated": "2026-12-26",
+    "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/KO_LaneStroke.core-1.0.1.zip",
+    "sha256": "ff4736d114aea114e0369033265a2a68ad8a5bcf47332941f1a3cd44a86be5f8",
+    "size_bytes": 798295,
     "plugin_type": "core"
   },
   {
@@ -3129,11 +3087,11 @@
     "id": "overdrive",
     "category": "plugin",
     "name": "overdrive",
-    "version": "1.0.1",
-    "last_updated": "2026-12-16",
-    "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/overdrive.core-1.0.1.zip",
-    "sha256": "40245e15e8b6a368f94f471b1d46a1b516a6b93c452221380799eaaa8e53adf1",
-    "size_bytes": 1440588,
+    "version": "1.0.3",
+    "last_updated": "2026-12-26",
+    "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/overdrive.core-1.0.3.zip",
+    "sha256": "380db9f81578241ce66d3afd08702db77f0a3b2efa62a45ac27685a8a5671165",
+    "size_bytes": 1442104,
     "plugin_type": "core"
   },
   {
@@ -3358,16 +3316,6 @@
     "size_bytes": 1007710
   },
   {
-    "id": "mp4-alpha-converter",
-    "category": "script",
-    "name": "MP4+Alpha.Converter",
-    "version": "2.0",
-    "last_updated": "2026-12-24",
-    "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/MP4%2BAlpha.Converter-2.0.zip",
-    "sha256": "95806a0a212a2837b5f82a9f08ddd841e3e822c84e3eae6b67dbf8b24a839465",
-    "size_bytes": 704451
-  },
-  {
     "id": "nebulamotion-interference",
     "category": "plugin",
     "name": "NebulaMotion Interference",
@@ -3419,5 +3367,120 @@
     "sha256": "a41962d2746a8c2172a9dc546dd4a1eff1a251fafcb9290c86a1eb0b82183ebe",
     "size_bytes": 555385,
     "plugin_type": "core"
+  },
+  {
+    "category": "extension",
+    "name": "drAEw",
+    "version": "1.0.018",
+    "last_updated": "2026-12-26",
+    "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/drAEw.v1.0.018.zip",
+    "description": "",
+    "sha256": "6f5841312936c3a42453397bc6076c5b701c52a62ace77d93ec388762807d10d",
+    "size_bytes": 4900139
+  },
+  {
+    "id": "atlas",
+    "category": "extension",
+    "name": "Atlas",
+    "version": "1.5.0",
+    "last_updated": "2026-12-26",
+    "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/Atlas.core-1.5.0.zip",
+    "sha256": "a33f5803651ccc64ca3c1a148ec05d8fdde8d0b8e4d2897a721a21b2a8ac5352",
+    "size_bytes": 609007,
+    "plugin_type": "core"
+  },
+  {
+    "id": "batchrender",
+    "category": "extension",
+    "name": "BatchRender",
+    "version": "1.0.0",
+    "last_updated": "2026-12-26",
+    "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/BatchRender.V1.0.0.zip",
+    "sha256": "4a132b527fedd95f9b0849faab03842b744dcf9e0d2dd8ea16030cde3a6ffeac",
+    "size_bytes": 1563766
+  },
+  {
+    "id": "citron",
+    "category": "extension",
+    "name": "Citron",
+    "version": "1.7.22",
+    "last_updated": "2026-12-26",
+    "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/Citron-1.7.22.zip",
+    "sha256": "9f1c3c8ffb9933753fc3ef8b2220387d753ddec6d1bddcb51e85b7499d025ee3",
+    "size_bytes": 1111140
+  },
+  {
+    "id": "dropical",
+    "category": "plugin",
+    "name": "Dropical",
+    "version": "1.0",
+    "last_updated": "2026-12-26",
+    "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/Dropical.core-1.0.zip",
+    "sha256": "068f96c2a9974b7fe1ea3dca9ea1bf49f9f6d26fd2c1f59870ee6a28a7f19193",
+    "size_bytes": 2593185,
+    "plugin_type": "core"
+  },
+  {
+    "id": "genlock",
+    "category": "extension",
+    "name": "GenLock",
+    "version": "1.2.2",
+    "last_updated": "2026-12-26",
+    "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/GenLock.v1.2.2.zip",
+    "sha256": "188775e9a5522404776c5a1a04da3cf8b1e2f36126a80233c7d44b3f104e6d67",
+    "size_bytes": 17833294
+  },
+  {
+    "id": "grungelock",
+    "category": "plugin",
+    "name": "GrungeLock",
+    "version": "1.0",
+    "last_updated": "2026-12-26",
+    "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/GrungeLock.core-1.0.zip",
+    "sha256": "6c525e69ba8fb023d460550232e069494af46e0a13d6f077396bd7110b74495d",
+    "size_bytes": 1883486,
+    "plugin_type": "core"
+  },
+  {
+    "id": "mp4-alpha-converter",
+    "category": "script",
+    "name": "MP4+Alpha.Converter",
+    "version": "2.0",
+    "last_updated": "2026-12-26",
+    "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/MP4%2BAlpha.Converter-2.0.zip",
+    "sha256": "95806a0a212a2837b5f82a9f08ddd841e3e822c84e3eae6b67dbf8b24a839465",
+    "size_bytes": 704451
+  },
+  {
+    "id": "signal-pro",
+    "category": "extension",
+    "name": "Signal.Pro",
+    "version": "1.5.14",
+    "last_updated": "2026-12-26",
+    "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/Signal.Pro-1.5.14.zip",
+    "sha256": "67f6a4c80fbcb8021cbd0330c4e9ad5f985166ab4623f0dec99938d96e4ec50c",
+    "size_bytes": 38181563
+  },
+  {
+    "id": "signal-pro",
+    "category": "plugin",
+    "name": "Signal.Pro",
+    "version": "1.5.14",
+    "last_updated": "2026-12-26",
+    "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/Signal.Pro.core-1.5.14.zip",
+    "sha256": "5984a04bc8144e9dc8da9f20aeeae318ed43c57102073d96880def0c68fac383",
+    "size_bytes": 4911826,
+    "plugin_type": "core"
+  },
+  {
+    "id": "vhs-audio",
+    "category": "plugin",
+    "name": "VHS Audio",
+    "version": "1.7.2",
+    "last_updated": "2026-12-26",
+    "link": "https://github.com/Neazimam/AdobePlugins/releases/download/Plugins/VHS_Audio-1.7.2.zip",
+    "sha256": "5d474303f157386bc8cdc42925f49480b1e06ed933844d137fe4100290edaa77",
+    "size_bytes": 298177,
+    "plugin_type": "aeplugin"
   }
 ]
